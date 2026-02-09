@@ -38,4 +38,6 @@ install(
 ament_export_include_directories(include)
 ament_export_libraries(SCServo)
 
-ament_package()
+ament_package(
+  CONFIG_EXTRAS "cmake/scservo_linux_vendor-extras.cmake"
+)
